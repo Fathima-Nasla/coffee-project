@@ -1,0 +1,25 @@
+body{background:url(burger1.jpg)no-repeat;
+background-size: cover;
+color: white;}
+
+.header h2{
+margin-top:100px ;
+padding-top: 2px;}
+
+.cantainer{margin-top: 60px;
+border-color: white;
+border-style: solid;
+border-width: 3px;
+border-radius: 5px;
+height: 200px;
+width: 400px;
+margin-left: 400px;
+padding-top: 30px;
+font-weight: bold;}
+
+.cantainer input{border-bottom: black;
+cursor: pointer;}
+.cantainer button{color: rgb(255, 255, 255);
+    cursor: pointer;
+background-color: rgb(14, 14, 14);}
+.cantainer h3{text-decoration: underline;}

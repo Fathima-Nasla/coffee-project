@@ -1,0 +1,117 @@
+.header{display: block;
+background-color: chocolate}
+
+.header h2{display: inline-block;
+padding-left: 20px;}
+
+.header ul{display: inline-block;
+    margin-left: 60%;
+    padding: 10px;}
+
+.header ul li{display: inline;
+    padding: 5px;
+    cursor: pointer;
+    color: black;
+}
+.header ul li:hover{
+color: black;}
+
+
+.home{
+    display: flex;
+    align-items: center;
+    background: url(pizza.jpg)no-repeat;
+    background-size:cover ;
+    background-position: center;
+color: white;
+margin-top: 10px;
+margin-bottom: 300px;
+height: 450px;}
+
+.home .content{max-width: 50rem;
+    margin-left: 30px;
+}
+
+.home .content h3{font-size: 3rem;
+    color:var(--white);
+    line-height: 1.2;}
+    
+.home .content p{font-size: 1.3rem;
+    line-height: 2;
+    color: var(--white);
+    padding: 1rem 0;
+}
+button{color:bisque;
+background-color: black;
+margin-bottom: 80px;
+width: 100px;
+height: 40px;}
+
+.food-sec{display: block;
+padding: 5px;} 
+
+.food h2{display:block;
+    font-size: 30px;
+    color: brown;
+    text-align: center;}
+
+.food-sec .container{display: inline-block;
+border-color: black;
+border-style: solid;
+border-width: 3px;
+padding-bottom: 5px;
+height: 280px;}
+
+.food-sec .container img{width: 200px;
+height: 150px;}
+.food-sec .container img:hover{transform: scale(0.7);
+cursor:pointer;}
+.food-sec .container h4{color: red;}
+.food-sec .container p{color: rgb(0, 0, 0);}
+
+
+
+.food-sec .container input{color: black;
+background-color: rgb(241, 55, 55);
+cursor: pointer;}
+
+.food-sec .container input:hover{transform: scale(1.1);
+margin-top: 100px;}
+
+.about-us h2{display:block;
+font-size: 30px;
+color: brown;
+text-align: center;}
+
+.aboutsec{display: flex;
+margin-left: 70px;}
+
+.aboutsec img{width: 300px;
+height: 200px;
+padding: 10px;
+border-radius: 10px;}
+
+.aboutsec p{margin-top: 50px;}
+
+.aboutsec p button{margin-top: 30px;
+cursor: pointer;}
+
+.contact h2{display:block;
+    font-size: 30px;
+    color: brown;
+    text-align: center;}
+
+.con-details{display: flex;
+width:1300px;
+background-color: black;
+color: white;
+padding: 10px;}  
+
+.con-details ul{display: inline-block;
+margin-left: 90px;}
+
+.con-details ul li{padding: 3px;
+color: white;}
+
+.con-details p{display: flex;
+margin-left: 70px;}

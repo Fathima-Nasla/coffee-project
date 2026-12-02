@@ -1,0 +1,23 @@
+.container{background: url(burger1.jpg);
+background-size: cover;
+background-position: center;
+border-color: red;
+border-width: 3px;
+border-style: solid;
+width: 600px;
+height: 400px;
+padding-top: 40px;}
+
+.header h2{color: red;
+    text-decoration: underline;}
+
+.container input{margin-top: 6px;
+    color: rgb(90, 85, 85);}
+    
+.container p{color: rgb(255, 255, 255);
+    font-size:bold}
+    
+button{color: rgb(0, 0, 0);
+        cursor: pointer;
+    background-color: rgb(255, 0, 0);
+margin: 8px;}

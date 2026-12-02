@@ -1,0 +1,25 @@
+.header h2{color: red;
+text-decoration: underline;}
+
+.container{width: 600px;
+    height: 400px;
+    background:url(cinnamencake.jpg)no-repeat;
+background-position: center;
+background-size: cover;
+border-color: rgb(255, 0, 0);
+border-width: 3px;
+border-style: solid;}    
+
+.container input{margin-top: 2px;
+color: rgb(90, 85, 85);}
+
+.container p{color: rgb(0, 0, 0);
+font-size:bold}
+
+ button{margin: 8px;
+background-color: red;
+color: black;
+cursor: pointer;}
+
+.pay-img img {width: 100px;
+height: 75px;}
